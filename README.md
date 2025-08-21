@@ -1,3 +1,7 @@
+# Objetivo do repositório
+
+Nesse repositório estou deixando os testes para compreensão e modificação no template padrão do modelo de Chatbot RAG do Microsoft Teams. Ele serve apenas como um ambiente de teste e aprendizado pessoal.
+
 # Overview of the Chat With Your Data (Custom Data Source) template
 
 This app template showcases how to build one of the most powerful applications enabled by LLM - sophisticated question-answering (Q&A) chat bots that can answer questions about specific source information right in the Microsoft Teams.
